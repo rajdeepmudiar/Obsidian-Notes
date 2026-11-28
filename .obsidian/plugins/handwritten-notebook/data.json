@@ -1,0 +1,125 @@
+{
+  "folderLevels": 1,
+  "folderStyle": "abbr",
+  "separator": "-",
+  "nameMode": "folderDate",
+  "dateSeparator": "-",
+  "dateParts": "dmy",
+  "selectMode": "rect",
+  "pressureEnabled": true,
+  "pressureSensitivity": 0.7,
+  "palmRejection": "auto",
+  "palmPenTimeout": 600,
+  "palmContactSize": 40,
+  "pinchZoom": true,
+  "middleMousePan": true,
+  "panKey": "Space",
+  "toolOptionsLayout": "popup",
+  "penPalette": [
+    "#000000",
+    "#dc2626",
+    "#2563eb",
+    "#16a34a",
+    "#737373"
+  ],
+  "highlighterPalette": [
+    "#facc15",
+    "#60a5fa",
+    "#4ade80",
+    "#f472b6",
+    "#fb923c"
+  ],
+  "pagesPanelSide": "right",
+  "pagesPanelColumns": 2,
+  "twoPageMode": "off",
+  "twoPageAlone": "last",
+  "dimInactivePages": true,
+  "defaultTemplate": "dots",
+  "defaultPaper": "#ffffff",
+  "pdfScale": 3,
+  "pdfExportMode": "ask",
+  "pdfExportFolder": "",
+  "pdfExportDiskFolder": "",
+  "pdfLastKind": "vault",
+  "pdfLastDisk": "",
+  "pdfLastFolder": "",
+  "penButtonAction": "menu",
+  "highlighterErase": "whole",
+  "longPressMenu": true,
+  "longPressMs": 350,
+  "penSizes": [
+    0.5,
+    1,
+    2
+  ],
+  "highSizes": [
+    15,
+    25,
+    35
+  ],
+  "shapeSizes": [
+    1.5,
+    3,
+    5
+  ],
+  "quickActions": [
+    "calculator",
+    "zoom",
+    "contents",
+    "pages"
+  ],
+  "toolbarHidden": [
+    "hand"
+  ],
+  "debugLog": false,
+  "zoomPresets": [],
+  "openZoom": 0,
+  "oledDarkPaper": false,
+  "oledDimToolbar": false,
+  "oledPixelShift": false,
+  "oledIdleDim": false,
+  "oledIdleMinutes": 3,
+  "canvasQuality": "balanced",
+  "lowLatencyInk": true,
+  "perfOverlay": false,
+  "shapeErase": "partial",
+  "attachmentLocation": "hidden",
+  "historyEnabled": true,
+  "historyInterval": 10,
+  "historyKeepDays": 30,
+  "historyMaxMB": 50,
+  "memory": {
+    "sizes": {
+      "pen": 2,
+      "highlighter": 2,
+      "eraser": 2,
+      "shape": 2
+    },
+    "penColor": "#000000",
+    "highlighterColor": "#facc15",
+    "customPen": [
+      "#ffffff"
+    ],
+    "customHigh": [],
+    "shapeColor": "#000000",
+    "shapeFillColor": "",
+    "customShape": [],
+    "shapeType": "triangle",
+    "shapeDash": "solid",
+    "shapeFill": "none",
+    "shapeOutline": true,
+    "shapeArrow": false,
+    "shapeTriRight": false,
+    "shapeOrtho": false
+  },
+  "lastPositions": {
+    "Bech/5th Sem/5S-27-11-2026.hnote": {
+      "page": 0,
+      "off": 188.58132770599653,
+      "zoom": 1,
+      "t": 1795887168174
+    }
+  },
+  "pagesPanelIntro": true,
+  "handToolIntro": true
+}

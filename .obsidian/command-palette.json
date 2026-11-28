@@ -1,0 +1,7 @@
+{
+  "pinned": [
+    "obsidian-git:init-repo",
+    "obsidian-git:edit-remotes",
+    "obsidian-git:clone-repo"
+  ]
+}
